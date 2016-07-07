@@ -1,4 +1,4 @@
-# Página Principal do projeto IMA!
+# Página Principal da Esfera MUSAT!
 
 Esta é a página que documenta o código utilizado para controlar a esfera MUSAT.
 
