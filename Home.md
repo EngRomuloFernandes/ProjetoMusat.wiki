@@ -1,4 +1,4 @@
-# Documentação do código usado no MUSAT vai aqui!
+# Página Principal do projeto IMA!
 
 Esta é a página que documenta o código utilizado para controlar a esfera MUSAT.
 
