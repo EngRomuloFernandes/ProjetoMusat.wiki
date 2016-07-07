@@ -6,4 +6,4 @@ Atualmente, aqui se encontra:
 
 * Firmware utilizado no Arduino (IMU, comunicação Ethernet, controle do motor, etc.).
 
-* Malhas de controle.
+* Malhas de controle em Simulink.
